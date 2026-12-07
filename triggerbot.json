@@ -1,0 +1,49 @@
+{
+  "netop": {
+    "enabled": true,
+    "ignoreInvisible": false,
+    "ignoreTeammates": true,
+    "blockCheck": true,
+    "followTargetLock": true,
+    "critOnly": true,
+    "respectCooldown": true,
+    "pauseWhileUsingItem": true,
+    "cps": 6.0,
+    "reach": 3.0,
+    "cooldownThreshold": 1.0,
+    "weapon": "NETHERITE_SWORD_OR_AXE",
+    "wTap": true
+  },
+  "sword": {
+    "enabled": false,
+    "ignoreInvisible": false,
+    "ignoreTeammates": true,
+    "blockCheck": true,
+    "followTargetLock": true,
+    "critOnly": false,
+    "respectCooldown": true,
+    "pauseWhileUsingItem": true,
+    "cps": 8.0,
+    "reach": 3.0,
+    "cooldownThreshold": 0.95,
+    "weapon": "SWORD",
+    "wTap": true
+  },
+  "aim": {
+    "enabled": true,
+    "ignoreInvisible": false,
+    "ignoreTeammates": true,
+    "visibilityCheck": true,
+    "targetLock": false,
+    "lockLossSeconds": 1.5,
+    "requireAttackKey": true,
+    "onlyMelee": true,
+    "adjustPitch": true,
+    "range": 3.5,
+    "fov": 25.0,
+    "strength": 0.12,
+    "maxStep": 1.5
+  },
+  "allowedServers": [],
+  "selectedTab": 0
+}

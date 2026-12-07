@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "triggerbot",
+  "version": "${version}",
+  "name": "TriggerBot",
+  "description": "Istemci tarafli, tek oyunculuda calisan PvP yardimci modul (TriggerNetop, TriggerSword, AimAssist). Cok oyunculuda yalnizca kullanicinin izin verdigi sunucularda aktif.",
+  "authors": ["Siz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.triggerbot.TriggerBotMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
